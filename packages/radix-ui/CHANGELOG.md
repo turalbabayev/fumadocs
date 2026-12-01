@@ -1,3 +1,9 @@
+## fumadocs-ui@16.19.9
+
+### Layout styles with `@tailwindcss/postcss` on Vite
+
+- `preset.css` keeps its layout styles in a Vite app that runs Tailwind CSS through `@tailwindcss/postcss`.
+
 ## fumadocs-ui@16.19.8
 
 ### Open accordions on hash change

@@ -1,3 +1,9 @@
+## fumadocs-mdx@15.6.5
+
+### Bun plugin in `Bun.build`
+
+- The Bun plugin also works as a bundler plugin of `Bun.build`, including the Macro API.
+
 ## fumadocs-mdx@15.6.4
 
 ### Macro collections in workspace packages
